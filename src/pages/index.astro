@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import FireEmblemCTA from '../components/FireEmblemCTA.astro';
+import YouTubeCTA from '../components/YouTubeCTA.astro';
+import { getPosts } from '../lib';
+const posts = await getPosts();
+const hero = posts.find((p) => p.data.featured) ?? posts[0];
+const rest = posts.filter((p) => p !== hero);
+---
+<Base>
+  <div class="wrap">
+    {hero && <PostCard post={hero} hero />}
+    <div class="grid">{rest.map((p) => <PostCard post={p} />)}</div>
+    {posts.length === 0 && <p>Nenhum post ainda.</p>}
+    <YouTubeCTA />
+    <FireEmblemCTA />
+  </div>
+</Base>

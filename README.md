@@ -1,0 +1,43 @@
+# Velho Blog
+
+Blog do canal [Velho Jogador](https://www.youtube.com/@VelhoteJogador): notícias, reviews e bastidores do mundo dos games. Site: https://velhoblog.online
+
+## O que já existe
+
+- **Home** com post em destaque e grade de cards (imagem, título, resumo e botão "Ler mais")
+- **Categorias** (Notícias, Reviews, Vídeos, Opinião, Artigos), **tags**, posts relacionados
+- **Botão do YouTube** no topo, no fim de cada post e no rodapé
+- **Compartilhar** (X, Threads, Facebook e copiar link)
+- **Comentários** por post via [giscus](https://giscus.app) (GitHub Discussions)
+- **Últimos 6 vídeos do YouTube (sem Shorts)** na página Vídeos, atualizados a cada deploy (*Actions → Deploy to GitHub Pages → Run workflow*)
+- Tema escuro/claro, RSS (`/rss.xml`), sitemap, Open Graph
+
+## Como criar um post
+
+1. `npm run new-post "Título do post"` cria `src/content/posts/AAAA-MM-DD-titulo.md` (ou crie o arquivo direto pelo GitHub).
+2. Coloque a capa em `src/assets/posts/` (use o nome indicado no `cover`).
+3. Preencha o texto em Markdown e troque `draft: true` por `draft: false`.
+4. Faça push na `main`: o GitHub Actions publica em ~1 minuto.
+
+Campos do topo do arquivo: `title`, `description` (resumo do card), `date`, `cover`, `coverAlt`, `category` (`noticia | review | video | opiniao | artigo`), `tags`, `featured` (post em destaque na home), `draft`, `youtube` (ID de vídeo opcional).
+
+## Para desenvolvedores
+
+```bash
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # gera dist/
+npm run check    # checagem de tipos
+```
+
+Requer Node 22.12+ (veja `.nvmrc`). Detalhes em [TECH_STACK.md](TECH_STACK.md).
+
+## Configuração única (publicação)
+
+1. No GitHub: *Settings → Pages → Source: GitHub Actions*, domínio personalizado `velhoblog.online`, marcar *Enforce HTTPS*.
+2. DNS do domínio: registros `A` do apex para `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; opcional `CNAME www` → `natan-dias.github.io`.
+3. Comentários: ative *Discussions* no repositório, instale o [app giscus](https://github.com/apps/giscus), gere os valores em https://giscus.app e preencha `repoId` e `categoryId` em `src/config.ts`.
+
+## Licença
+
+Conteúdo dos posts © Velho Blog. Código sob MIT, se aplicável.

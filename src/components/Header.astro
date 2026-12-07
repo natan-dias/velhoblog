@@ -1,0 +1,16 @@
+---
+import { SITE, CATEGORIES } from '../config';
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="/" class="brand"><img src="/logo.png" alt="" width="40" height="40" /><span class="brand-text">Velho Blog<small>Blog do canal Velho Jogador</small></span></a>
+    <nav aria-label="Principal">
+      {Object.entries(CATEGORIES).map(([k, v]) => <a href={`/categoria/${k}/`}>{v}</a>)}
+      <a href="/sobre/">Sobre</a>
+    </nav>
+    <div class="actions">
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Alternar tema claro/escuro">◐</button>
+      <a class="btn btn-yt" href={SITE.youtube} target="_blank" rel="noopener">▶ YouTube</a>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import FireEmblemCTA from '../components/FireEmblemCTA.astro';
+import YouTubeCTA from '../components/YouTubeCTA.astro';
+import { Content } from '../content/sobre.md';
+---
+<Base title="Sobre" description="Sobre o Velho Blog e o canal Velho Jogador.">
+  <div class="wrap post">
+    <div class="prose"><Content /></div>
+    <YouTubeCTA />
+    <FireEmblemCTA />
+  </div>
+</Base>

@@ -1,0 +1,45 @@
+---
+import { render } from 'astro:content';
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
+import Giscus from '../../components/Giscus.astro';
+import FireEmblemCTA from '../../components/FireEmblemCTA.astro';
+import YouTubeCTA from '../../components/YouTubeCTA.astro';
+import { getPosts, fmtDate, readingTime, slugify } from '../../lib';
+import { CATEGORIES, SITE } from '../../config';
+import { getImage } from 'astro:assets';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post, posts } }));
+}
+const { post, posts } = Astro.props;
+const d = post.data;
+const { Content } = await render(post);
+const og = await getImage({ src: d.cover, width: 1200, format: 'jpg' });
+const related = posts.filter((p) => p.id !== post.id && (p.data.category === d.category)).slice(0, 3);
+const url = new URL(Astro.url.pathname, SITE.url).href;
+---
+<Base title={d.title} description={d.description} image={og.src} type="article">
+  <article class="wrap post">
+    <a class="chip" href={`/categoria/${d.category}/`}>{CATEGORIES[d.category]}</a>
+    <h1>{d.title}</h1>
+    <p class="lead">{d.description}</p>
+    <div class="meta"><time datetime={d.date.toISOString()}>{fmtDate(d.date)}</time> · {readingTime(post.body)} min de leitura</div>
+    <Image src={d.cover} alt={d.coverAlt} class="cover" widths={[640, 1000, 1280]} sizes="(min-width: 900px) 800px, 100vw" loading="eager" />
+    {d.youtube && (
+      <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${d.youtube}`} title="Vídeo do YouTube" loading="lazy" allowfullscreen></iframe></div>
+    )}
+    <div class="prose"><Content /></div>
+    <div class="tags">{d.tags.map((t) => <a class="chip" href={`/tags/${slugify(t)}/`}>#{t}</a>)}</div>
+    <ShareButtons url={url} title={d.title} />
+    <YouTubeCTA />
+    <FireEmblemCTA />
+    <Giscus />
+    {related.length > 0 && (
+      <section><h2>Leia também</h2><div class="grid">{related.map((p) => <PostCard post={p} />)}</div></section>
+    )}
+  </article>
+</Base>

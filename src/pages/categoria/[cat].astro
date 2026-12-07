@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPosts, getLatestVideos, fmtDate } from '../../lib';
+import { CATEGORIES, YOUTUBE_CHANNEL_ID, LATEST_VIDEOS, SITE } from '../../config';
+export function getStaticPaths() {
+  return Object.keys(CATEGORIES).map((cat) => ({ params: { cat } }));
+}
+const { cat } = Astro.params as { cat: keyof typeof CATEGORIES };
+const posts = (await getPosts()).filter((p) => p.data.category === cat);
+const videos = cat === 'video' ? await getLatestVideos(YOUTUBE_CHANNEL_ID, LATEST_VIDEOS) : [];
+---
+<Base title={CATEGORIES[cat]}>
+  <div class="wrap">
+    <h1>{CATEGORIES[cat]}</h1>
+    {cat === 'video' && (
+      <section class="yt-latest">
+        <h2>Últimos vídeos no YouTube</h2>
+        {videos.length > 0 ? (
+          <div class="grid">
+            {videos.map((v) => (
+              <article class="card">
+                <a href={v.url} class="card-img" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src={v.thumb} alt="" loading="lazy" width="480" height="360" /></a>
+                <div class="card-body">
+                  <h3><a href={v.url} target="_blank" rel="noopener">{v.title}</a></h3>
+                  <div class="meta"><time datetime={v.date.toISOString()}>{fmtDate(v.date)}</time></div>
+                  <a class="btn btn-yt" href={v.url} target="_blank" rel="noopener">▶ Assistir</a>
+                </div>
+              </article>
+            ))}
+          </div>
+        ) : (
+          <p class="muted">Veja os vídeos direto no <a href={SITE.youtube} target="_blank" rel="noopener">canal</a>.</p>
+        )}
+      </section>
+    )}
+    <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+    {posts.length === 0 && cat !== 'video' && <p class="muted">Nenhum post nesta categoria ainda.</p>}
+  </div>
+</Base>

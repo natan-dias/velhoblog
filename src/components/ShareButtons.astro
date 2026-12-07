@@ -1,0 +1,24 @@
+---
+interface Props { url: string; title: string; }
+const { url, title } = Astro.props;
+const u = encodeURIComponent(url), t = encodeURIComponent(title);
+const links = [
+  ['X', `https://twitter.com/intent/tweet?text=${t}&url=${u}`],
+  ['Threads', `https://www.threads.net/intent/post?text=${t}%20${u}`],
+  ['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`],
+];
+---
+<div class="share" data-url={url} data-title={title}>
+  <strong>Compartilhe:</strong>
+  {links.map(([n, h]) => <a class="btn btn-sm" href={h} target="_blank" rel="noopener">{n}</a>)}
+  <button type="button" class="btn btn-sm" data-copy>Copiar link</button>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.share').forEach((el) => {
+    const btn = el.querySelector<HTMLButtonElement>('[data-copy]')!;
+    btn.addEventListener('click', async () => {
+      const { url } = el.dataset;
+      try { await navigator.clipboard.writeText(url!); btn.textContent = 'Copiado!'; } catch { btn.textContent = url!; }
+    });
+  });
+</script>

@@ -1,0 +1,24 @@
+---
+import { Image } from 'astro:assets';
+import { CATEGORIES } from '../config';
+import { fmtDate, readingTime, type Post } from '../lib';
+interface Props { post: Post; hero?: boolean; }
+const { post, hero = false } = Astro.props;
+const d = post.data;
+const href = `/posts/${post.id}/`;
+---
+<article class:list={['card', { hero }]}>
+  <a href={href} class="card-img" tabindex="-1" aria-hidden="true">
+    <Image src={d.cover} alt="" widths={hero ? [640, 1000, 1280] : [400, 640]} sizes={hero ? '(min-width: 900px) 60vw, 100vw' : '(min-width: 900px) 360px, 100vw'} loading={hero ? 'eager' : 'lazy'} />
+  </a>
+  <div class="card-body">
+    <a class="chip" href={`/categoria/${d.category}/`}>{CATEGORIES[d.category]}</a>
+    <h2><a href={href}>{d.title}</a></h2>
+    <p>{d.description}</p>
+    <div class="meta">
+      <time datetime={d.date.toISOString()}>{fmtDate(d.date)}</time> · {readingTime(post.body)} min de leitura
+      {d.draft && <strong> · RASCUNHO</strong>}
+    </div>
+    <a class="btn" href={href}>Ler mais →</a>
+  </div>
+</article>

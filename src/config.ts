@@ -11,9 +11,9 @@ export const SITE = {
 // Enquanto repoId/categoryId estiverem vazios, os comentários não são exibidos.
 export const GISCUS = {
   repo: 'natan-dias/velhoblog',
-  repoId: '',
+  repoId: 'R_kgDOV1pI6w',
   category: 'Comentários',
-  categoryId: '',
+  categoryId: 'DIC_kwDOV1pI684DNAC5',
 };
 
 export const CATEGORIES = {

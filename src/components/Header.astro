@@ -1,16 +1,37 @@
 ---
 import { SITE, CATEGORIES } from '../config';
 ---
-<header class="site-header">
+<header class="site-header" data-header>
   <div class="wrap bar">
     <a href="/" class="brand"><img src="/logo.png" alt="" width="40" height="40" /><span class="brand-text">Velho Blog<small>Blog do canal Velho Jogador</small></span></a>
-    <nav aria-label="Principal">
+    <nav id="site-nav" aria-label="Principal">
       {Object.entries(CATEGORIES).map(([k, v]) => <a href={`/categoria/${k}/`}>{v}</a>)}
       <a href="/sobre/">Sobre</a>
+      <a class="btn btn-yt nav-yt" href={SITE.youtube} target="_blank" rel="noopener">▶ YouTube</a>
     </nav>
     <div class="actions">
       <button type="button" class="icon-btn" data-theme-toggle aria-label="Alternar tema claro/escuro">◐</button>
-      <a class="btn btn-yt" href={SITE.youtube} target="_blank" rel="noopener">▶ YouTube</a>
+      <a class="btn btn-yt header-yt" href={SITE.youtube} target="_blank" rel="noopener">▶ YouTube</a>
+      <button type="button" class="icon-btn menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu" data-menu-toggle>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path class="bars" d="M4 6h16M4 12h16M4 18h16" /><path class="x" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
     </div>
   </div>
 </header>
+<script>
+  const header = document.querySelector<HTMLElement>('[data-header]')!;
+  const btn = header.querySelector<HTMLButtonElement>('[data-menu-toggle]')!;
+  const setOpen = (open: boolean, returnFocus = false) => {
+    header.toggleAttribute('data-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    if (!open && returnFocus) btn.focus();
+  };
+  btn.addEventListener('click', () => setOpen(!header.hasAttribute('data-open')));
+  header.querySelectorAll('nav a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && header.hasAttribute('data-open')) setOpen(false, true); });
+  document.addEventListener('click', (e) => { if (!header.contains(e.target as Node)) setOpen(false); });
+  matchMedia('(min-width: 801px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
+</script>

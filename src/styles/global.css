@@ -23,8 +23,8 @@ h1 { font-size: clamp(2rem, 5vw, 3rem); margin: .4em 0; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
 .brand-text small { font: 500 .72rem var(--sans); color: var(--muted); letter-spacing: 0; }
 nav { display: flex; gap: 4px; flex: 1; overflow-x: auto; }
-nav a { padding: 10px 12px; border-radius: 8px; text-decoration: none; color: var(--muted); white-space: nowrap; }
-nav a:hover { color: var(--text); background: var(--surface-2); }
+.site-header nav a { padding: 10px 12px; border-radius: 8px; text-decoration: none; color: var(--muted); white-space: nowrap; }
+.site-header nav a:hover { color: var(--text); background: var(--surface-2); }
 .actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
 .icon-btn { min-width: 44px; min-height: 44px; border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 10px; cursor: pointer; font-size: 1.1rem; }
 
@@ -77,3 +77,21 @@ nav a:hover { color: var(--text); background: var(--surface-2); }
 @media (max-width: 900px) { .yt-latest .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .yt-latest .grid { grid-template-columns: 1fr; } }
 .cta + .cta { margin-top: -16px; }
+
+/* Menu móvel (hambúrguer) */
+.menu-btn, .nav-yt { display: none; }
+.menu-btn .x { display: none; }
+.site-header[data-open] .menu-btn .bars { display: none; }
+.site-header[data-open] .menu-btn .x { display: block; }
+@media (max-width: 800px) {
+  .bar { gap: 8px 12px; padding-block: 8px; }
+  .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
+  .js .header-yt { display: none; }
+  .site-header nav { order: 3; flex-basis: 100%; }
+  /* sem JS, os links ficam numa linha rolável; com JS, viram um painel recolhível */
+  .js .site-header nav { display: none; flex-direction: column; gap: 2px; padding: 8px 0 12px; max-height: calc(100dvh - 72px); overflow-y: auto; }
+  .js .site-header[data-open] nav { display: flex; }
+  .js .site-header nav a { min-height: 48px; display: flex; align-items: center; font-size: 1.05rem; padding: 0 12px; }
+  .js .nav-yt { display: inline-flex; margin-top: 8px; color: #fff; justify-content: center; }
+  .js .site-header nav a.nav-yt:hover { background: var(--yt); }
+}

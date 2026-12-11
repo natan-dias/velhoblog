@@ -1,7 +1,7 @@
 # Tech stack
 
 ## Stack
-- Astro 5 (static output), content collections with zod schema (`src/content.config.ts`)
+- Astro 7 (static output), content collections with zod schema (`src/content.config.ts`)
 - Plain CSS (`src/styles/global.css`), self-hosted fonts via `@fontsource-variable` (Inter, Space Grotesk)
 - `@astrojs/rss`, `@astrojs/sitemap`
 - giscus for comments (GitHub Discussions)
@@ -19,4 +19,4 @@
 ## Notes
 - Language: pt-BR only.
 - Drafts show in dev but are excluded from production builds.
-- `astro check` needs Node >= 22.12 (CJS/ESM interop); older Node can still build.
+- Astro 7 requires Node >= 22.23.4 (see `.nvmrc`).

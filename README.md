@@ -30,7 +30,7 @@ npm run build    # gera dist/
 npm run check    # checagem de tipos
 ```
 
-Requer Node 22.12+ (veja `.nvmrc`). Detalhes em [TECH_STACK.md](TECH_STACK.md).
+Requer Node 22.23.4+ (veja `.nvmrc`). Detalhes em [TECH_STACK.md](TECH_STACK.md).
 
 ## Configuração única (publicação)
 

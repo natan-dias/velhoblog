@@ -40,4 +40,6 @@ Requer Node 22.12+ (veja `.nvmrc`). Detalhes em [TECH_STACK.md](TECH_STACK.md).
 
 ## Licença
 
-Conteúdo dos posts © Velho Blog. Código sob MIT, se aplicável.
+Código sob licença [MIT](LICENSE). Textos, imagens e logos dos posts © Velho Blog / Natan Dias, todos os direitos reservados (o MIT cobre apenas o código). Imagens e nomes de jogos pertencem aos seus donos.
+
+Vulnerabilidades: veja [SECURITY.md](SECURITY.md).

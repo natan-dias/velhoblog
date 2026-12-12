@@ -20,7 +20,6 @@ export const CATEGORIES = {
   noticia: 'Notícias',
   review: 'Reviews',
   video: 'Vídeos',
-  opiniao: 'Opinião',
   artigo: 'Artigos',
 } as const;
 export type Category = keyof typeof CATEGORIES;

@@ -11,7 +11,7 @@ const posts = defineCollection({
       date: z.coerce.date(),
       cover: image(),
       coverAlt: z.string().default(''),
-      category: z.enum(['noticia', 'review', 'video', 'opiniao', 'artigo']).default('noticia'),
+      category: z.enum(['noticia', 'review', 'video', 'artigo']).default('noticia'),
       tags: z.array(z.string()).default([]),
       draft: z.boolean().default(false),
       featured: z.boolean().default(false),

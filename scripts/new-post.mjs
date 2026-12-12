@@ -25,7 +25,7 @@ description: "Resumo curto do post (aparece no card, até ~200 caracteres)."
 date: ${date}
 cover: "../../assets/posts/${date}-${slug}.jpg"
 coverAlt: "Descrição da imagem"
-category: noticia # noticia | review | video | opiniao | artigo
+category: noticia # noticia | review | video | artigo
 tags: []
 featured: false
 draft: true # troque para false para publicar

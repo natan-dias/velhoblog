@@ -5,7 +5,7 @@ Blog do canal [Velho Jogador](https://www.youtube.com/@VelhoteJogador): notícia
 ## O que já existe
 
 - **Home** com post em destaque e grade de cards (imagem, título, resumo e botão "Ler mais")
-- **Categorias** (Notícias, Reviews, Vídeos, Opinião, Artigos), **tags**, posts relacionados
+- **Categorias** (Notícias, Reviews, Vídeos, Artigos), **tags**, posts relacionados
 - **Botão do YouTube** no topo, no fim de cada post e no rodapé
 - **Compartilhar** (X, Threads, Facebook e copiar link)
 - **Comentários** por post via [giscus](https://giscus.app) (GitHub Discussions)
@@ -19,7 +19,7 @@ Blog do canal [Velho Jogador](https://www.youtube.com/@VelhoteJogador): notícia
 3. Preencha o texto em Markdown e troque `draft: true` por `draft: false`.
 4. Faça push na `main`: o GitHub Actions publica em ~1 minuto.
 
-Campos do topo do arquivo: `title`, `description` (resumo do card), `date`, `cover`, `coverAlt`, `category` (`noticia | review | video | opiniao | artigo`), `tags`, `featured` (post em destaque na home), `draft`, `youtube` (ID de vídeo opcional).
+Campos do topo do arquivo: `title`, `description` (resumo do card), `date`, `cover`, `coverAlt`, `category` (`noticia | review | video | artigo`), `tags`, `featured` (post em destaque na home), `draft`, `youtube` (ID de vídeo opcional).
 
 ## Para desenvolvedores
 

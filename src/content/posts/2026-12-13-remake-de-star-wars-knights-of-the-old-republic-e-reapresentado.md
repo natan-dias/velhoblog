@@ -13,6 +13,8 @@ agentStory: "star-wars-kotor-remake-re-reveal-2027"
 agentSources: ["https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc","https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/"]
 ---
 
+Olá jogadoras e jogadores,
+
 No dia 11 de dezembro de 2026, a Saber Interactive reapresentou o remake de Star Wars: Knights of the Old Republic.
 
 As plataformas confirmadas são:
@@ -36,11 +38,11 @@ Agora, é bom segurar um pouco a empolgação com o restante. Se o rumor sobre 2
 
 O que eu espero ver daqui para frente é bastante gameplay e informações claras sobre o que muda nesta nova versão. Também torço para que ela venha com localização em português do Brasil, algo que faria bastante diferença para muita gente por aqui.
 
-E vocês, estão animados? Bons jogos!
+E vocês, estão animados? 
+
+Bons jogos!
 
 ## Fontes
 
 - [Gematsu: Star Wars: Knights of the Old Republic Remake re-revealed for PS5, Xbox Series, Switch 2, and PC](<https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc>)
 - [VGC: Star Wars Knights of the Old Republic Remake trailer confirms Xbox and Switch 2 versions as well as PS5](<https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/>)
-
-*Escrito com apoio de IA e revisado por Natan Almeida - Velho Jogador*

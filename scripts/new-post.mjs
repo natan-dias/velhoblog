@@ -33,6 +33,16 @@ draft: true # troque para false para publicar
 ---
 
 Escreva o post aqui em Markdown.
+
+![Descrição da imagem 1](../../assets/posts/${date}-${slug}-1.jpg)
+
+Continue o texto aqui.
+
+![Descrição da imagem 2](../../assets/posts/${date}-${slug}-2.jpg)
+
+Continue o texto aqui.
 `,
 );
-console.log(`Criado: ${file}\nColoque a capa em src/assets/posts/${date}-${slug}.jpg`);
+console.log(
+  `Criado: ${file}\nColoque em src/assets/posts/: ${date}-${slug}.jpg (capa), ${date}-${slug}-1.jpg e ${date}-${slug}-2.jpg (imagens do texto).\nOutra extensão (.jpeg/.png)? Ajuste no .md. Não quer uma imagem? Apague a linha dela.`,
+);

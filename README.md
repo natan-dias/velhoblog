@@ -15,7 +15,7 @@ Blog do canal [Velho Jogador](https://www.youtube.com/@VelhoteJogador): notícia
 ## Como criar um post
 
 1. `npm run new-post "Título do post"` cria `src/content/posts/AAAA-MM-DD-titulo.md` (ou crie o arquivo direto pelo GitHub).
-2. Coloque a capa em `src/assets/posts/` (use o nome indicado no `cover`).
+2. Coloque a capa em `src/assets/posts/` (use o nome indicado no `cover`). O modelo também traz dois espaços de imagem no texto (`...-1.jpg` e `...-2.jpg`, responsivas no celular): adicione os arquivos ou apague as linhas que não usar.
 3. Preencha o texto em Markdown e troque `draft: true` por `draft: false`.
 4. Faça push na `main`: o GitHub Actions publica em ~1 minuto.
 

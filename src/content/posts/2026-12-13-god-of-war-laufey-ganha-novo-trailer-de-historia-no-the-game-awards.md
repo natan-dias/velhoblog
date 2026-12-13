@@ -40,5 +40,3 @@ E vocês, o que esperam da aventura da Faye? Bons jogos!
 ## Fontes
 
 - [PlayStation Blog: God of War Laufey’s new Story Trailer showcases Faye’s deadly magic](<https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/>)
-
-*Escrito com apoio de IA e revisado por Natan Almeida - Velho Jogador*

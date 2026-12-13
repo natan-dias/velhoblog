@@ -45,5 +45,3 @@ Se você tem interesse, minha dica é não deixar para a última hora e ficar de
 ## Fontes
 
 - [Steam: Monster Hunter Wilds: Monster Hunter Wilds: Ascendance Beta Test](<https://store.steampowered.com/news/app/2246340/view/692028372031636480>)
-
-*Escrito com apoio de IA e revisado por Natan Almeida - Velho Jogador*

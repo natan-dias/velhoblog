@@ -42,5 +42,3 @@ E vocês, estão animados? Bons jogos!
 
 - [Gematsu: Star Wars: Knights of the Old Republic Remake re-revealed for PS5, Xbox Series, Switch 2, and PC](<https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc>)
 - [VGC: Star Wars Knights of the Old Republic Remake trailer confirms Xbox and Switch 2 versions as well as PS5](<https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/>)
-
-*Escrito com apoio de IA e revisado por Natan Almeida - Velho Jogador*

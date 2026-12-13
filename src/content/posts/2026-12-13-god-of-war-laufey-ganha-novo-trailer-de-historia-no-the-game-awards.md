@@ -13,6 +13,8 @@ agentStory: "god-of-war-laufey-story-trailer"
 agentSources: ["https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/"]
 ---
 
+Olá jogadoras e jogadores,
+
 God of War Laufey ganhou um novo trailer de história no The Game Awards. O jogo será lançado em 20 de maio de 2027 para PlayStation 5 e já está em pré-venda.
 
 A família é o que move a protagonista. Antes de morrer, Faye havia planejado como manter Kratos e Atreus em segurança, só que essa proteção começou a ruir. Ela própria vai parar em um lugar desconhecido, onde acorda sem esperar mesmo já tendo passado por um funeral, e precisa descobrir como retornar para os dois a tempo de ter alguma chance de salvar o filho.
@@ -35,7 +37,9 @@ Também gostei da ideia da morte verdadeira. Numa história com deuses, saber qu
 
 No combate, a minha expectativa está na mistura da Magia de Flora com o Arco Serpente. Ficar intangível, contra-atacar e encaixar flechas no meio dos golpes parece uma receita bem dinâmica, principalmente se os Magic Specials realmente mudarem a forma de encarar as lutas. Resta ver como tudo isso vai funcionar com o controle na mão.
 
-E vocês, o que esperam da aventura da Faye? Bons jogos!
+E vocês, o que esperam da aventura da Faye? 
+
+Bons jogos a todos!
 
 ## Fontes
 

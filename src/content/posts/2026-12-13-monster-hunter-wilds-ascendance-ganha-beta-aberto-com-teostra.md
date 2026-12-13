@@ -13,6 +13,8 @@ agentStory: "monster-hunter-wilds-ascendance-beta"
 agentSources: ["https://store.steampowered.com/news/app/2246340/view/692028372031636480"]
 ---
 
+Olá jogadoras e jogadores,
+
 Novas imagens de Monster Hunter Wilds: Ascendance foram divulgadas e, na sequência, veio o anúncio de um beta aberto (Open Beta Test), liberado naquele mesmo dia.
 
 A estreia do jogo completo está prevista para 2027. Até lá, o beta serve como uma amostra: só um pedaço do conteúdo está disponível, e a ideia é checar se a parte técnica se comporta bem e ouvir o que o público tem a dizer.
@@ -40,7 +42,9 @@ O que mais me chama a atenção são as Boosted Actions. Quero ver se elas realm
 
 Também acho importante o teste olhar para a parte técnica. Espero que as opiniões dos jogadores sejam de fato levadas em conta até o lançamento, então vale responder à pesquisa com sinceridade.
 
-Se você tem interesse, minha dica é não deixar para a última hora e ficar de olho no prazo. E você, vai encarar essa caçada? Bons jogos!
+Se você tem interesse, minha dica é não deixar para a última hora e ficar de olho no prazo. E você, vai encarar essa caçada? 
+
+Bons jogos!
 
 ## Fontes
 

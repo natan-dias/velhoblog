@@ -7,6 +7,7 @@ import { SITE, CATEGORIES } from '../config';
     <nav id="site-nav" aria-label="Principal">
       {Object.entries(CATEGORIES).map(([k, v]) => <a href={`/categoria/${k}/`}>{v}</a>)}
       <a href="/sobre/">Sobre</a>
+      <a href="/colabore/">Colabore</a>
       <a class="btn btn-yt nav-yt" href={SITE.youtube} target="_blank" rel="noopener">▶ YouTube</a>
     </nav>
     <div class="actions">

@@ -7,7 +7,7 @@ coverAlt: "Descrição da imagem"
 category: review # noticia | review | video | artigo
 tags: ["review", "GTA VI", "artigo", "opinião"]
 featured: false
-draft: true # troque para false para publicar
+draft: false # troque para false para publicar
 # youtube: "ID_DO_VIDEO" # opcional: incorpora um vídeo do YouTube
 ---
 

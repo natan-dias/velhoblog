@@ -37,6 +37,7 @@ Requer Node 22.23.4+ (veja `.nvmrc`). Detalhes em [TECH_STACK.md](TECH_STACK.md)
 1. No GitHub: *Settings → Pages → Source: GitHub Actions*, domínio personalizado `velhoblog.online`, marcar *Enforce HTTPS*.
 2. DNS do domínio: registros `A` do apex para `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; opcional `CNAME www` → `natan-dias.github.io`.
 3. Comentários: ative *Discussions* no repositório, instale o [app giscus](https://github.com/apps/giscus), gere os valores em https://giscus.app e preencha `repoId` e `categoryId` em `src/config.ts`.
+4. Google: no [Search Console](https://search.google.com/search-console), adicione a propriedade *Domínio* `velhoblog.online` (verificação por registro TXT no DNS), envie o sitemap `sitemap-index.xml` e use *Inspeção de URL → Solicitar indexação* nas páginas principais. O `robots.txt` já aponta para o sitemap.
 
 ## Licença
 

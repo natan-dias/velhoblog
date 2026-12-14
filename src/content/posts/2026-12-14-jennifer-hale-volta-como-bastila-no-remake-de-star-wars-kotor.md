@@ -2,8 +2,8 @@
 title: "Jennifer Hale volta como Bastila no remake de Star Wars: KOTOR"
 description: "Revelado no The Game Awards, o retorno de Jennifer Hale como Bastila Shan vem com a promessa de reforçar a história da personagem sem mudar sua identidade."
 date: 2026-12-14
-cover: "../../assets/posts/placeholder-noticia.png"
-coverAlt: "Imagem a escolher"
+cover: "../../assets/posts/2026-12-14-bastila.JPG"
+coverAlt: "Jennifer Hale volta como Bastila"
 category: noticia
 tags: ["star wars","kotor","remake","jennifer hale"]
 draft: false

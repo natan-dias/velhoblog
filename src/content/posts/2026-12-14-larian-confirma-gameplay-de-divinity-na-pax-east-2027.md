@@ -2,8 +2,8 @@
 title: "Larian confirma 90 minutos de gameplay de Divinity ao vivo na PAX East 2027"
 description: "A Larian marcou para 22 de abril de 2027, em Boston, a revelação do gameplay de Divinity: 90 minutos ao vivo, sem trailers."
 date: 2026-12-14
-cover: "../../assets/posts/placeholder-noticia.png"
-coverAlt: "Imagem a escolher"
+cover: "../../assets/posts/2026-12-14-divinity.JPG"
+coverAlt: "Larian confirma gameplay de Divinity"
 category: noticia
 tags: ["divinity","larian studios","pax east 2027","baldur's gate 3"]
 draft: false

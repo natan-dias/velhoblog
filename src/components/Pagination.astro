@@ -1,0 +1,12 @@
+---
+import type { Page } from 'astro';
+interface Props { page: Page<unknown>; }
+const { page } = Astro.props;
+---
+{page.lastPage > 1 && (
+  <nav class="pagination" aria-label="Paginação">
+    {page.url.prev ? <a class="btn btn-sm" href={page.url.prev} rel="prev">← Mais recentes</a> : <span class="btn btn-sm" aria-disabled="true">← Mais recentes</span>}
+    <span class="muted">Página {page.currentPage} de {page.lastPage}</span>
+    {page.url.next ? <a class="btn btn-sm" href={page.url.next} rel="next">Posts anteriores →</a> : <span class="btn btn-sm" aria-disabled="true">Posts anteriores →</span>}
+  </nav>
+)}

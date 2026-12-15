@@ -1,0 +1,30 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import Pagination from '../components/Pagination.astro';
+import FireEmblemCTA from '../components/FireEmblemCTA.astro';
+import YouTubeCTA from '../components/YouTubeCTA.astro';
+import { getPosts } from '../lib';
+import { POSTS_PER_PAGE } from '../config';
+export const getStaticPaths = (async ({ paginate }) => {
+  const posts = await getPosts();
+  const hero = posts.find((p) => p.data.featured) ?? posts[0];
+  // O destaque abre a página 1 e conta dentro dos 7 posts.
+  return paginate(hero ? [hero, ...posts.filter((p) => p !== hero)] : [], { pageSize: POSTS_PER_PAGE });
+}) satisfies GetStaticPaths;
+const { page } = Astro.props;
+const isFirst = page.currentPage === 1;
+const hero = isFirst ? page.data[0] : undefined;
+const rest = isFirst ? page.data.slice(1) : page.data;
+---
+<Base title={isFirst ? undefined : `Página ${page.currentPage}`}>
+  <div class="wrap">
+    {hero && <PostCard post={hero} hero />}
+    <div class="grid">{rest.map((p) => <PostCard post={p} />)}</div>
+    {page.data.length === 0 && <p>Nenhum post ainda.</p>}
+    <Pagination page={page} />
+    <YouTubeCTA />
+    <FireEmblemCTA />
+  </div>
+</Base>

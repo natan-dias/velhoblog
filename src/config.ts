@@ -27,3 +27,5 @@ export type Category = keyof typeof CATEGORIES;
 // Feed público do canal; a lista de vídeos é atualizada a cada build/deploy.
 export const YOUTUBE_CHANNEL_ID = 'UCCT3rfjcmEzx3zmBO1ILRhw';
 export const LATEST_VIDEOS = 6;
+
+export const POSTS_PER_PAGE = 7;

@@ -6,6 +6,7 @@ Blog do canal [Velho Jogador](https://www.youtube.com/@VelhoteJogador): notícia
 
 - **Home** com post em destaque e grade de cards (imagem, título, resumo e botão "Ler mais")
 - **Categorias** (Notícias, Reviews, Vídeos, Artigos), **tags**, posts relacionados
+- **Paginação**: 7 posts por página na home, categorias e tags (as páginas novas surgem sozinhas conforme os posts aumentam; ajuste `POSTS_PER_PAGE` em `src/config.ts`)
 - **Botão do YouTube** no topo, no fim de cada post e no rodapé
 - **Compartilhar** (X, Threads, Facebook e copiar link)
 - **Comentários** por post via [giscus](https://giscus.app) (GitHub Discussions)

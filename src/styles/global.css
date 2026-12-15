@@ -95,3 +95,6 @@ nav { display: flex; gap: 4px; flex: 1; overflow-x: auto; }
   .js .nav-yt { display: inline-flex; margin-top: 8px; color: #fff; justify-content: center; }
   .js .site-header nav a.nav-yt:hover { background: var(--yt); }
 }
+
+.pagination { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin: 32px 0; }
+.pagination .btn[aria-disabled="true"] { visibility: hidden; }

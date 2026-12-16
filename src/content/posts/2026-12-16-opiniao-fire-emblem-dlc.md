@@ -6,7 +6,7 @@ cover: "../../assets/posts/2026-12-16-FE-DLC-artigo.jpg"
 coverAlt: "Opinião sobre a DLC de Fire Emblem Fortune's Weave"
 category: artigo
 tags: ["nintendo", "fire emblem", "fire emblem fortune's weave", "dlc"]
-draft: true
+draft: false
 featured: false
 ---
 
@@ -14,7 +14,7 @@ Confesso que a chegada da wave 2 da DLC de Fire Emblem Fortune's Weave me deixou
 
 Quem vem me acompanhando sabe o quanto eu amo Fire Emblem Fortune's Weave. De fato, o meu canal do Youtube trata basicamente desse jogo tem mais de um mês. Mas ao terminar e continuar gerando conteúdo, pensei em adquirir a DLC ainda este ano, porém não o fiz e acho que fiz bem. A wave 2 trouxe algumas limitações nos personagens que foram adicionados que eu entendo, mas reduz muito a justificativa para o preço e para o timing desta expansão. Novamente, como eu mesmo citei no meu vídeo do Youtube, fiquei com a sensação de "jogo incompleto" no lançamento.
 
-Confira a notícia completa em nosso site aqui: ![Wave 2 do Expansion Pack de Fire Emblem Fortune's Weave](https://velhoblog.online/posts/2026-12-16-wave-2-do-expansion-pass-de-fire-emblem-fortune-s-weave-traz-deuses-limitados)
+Confira a notícia completa em nosso site aqui: [Wave 2 do Expansion Pass de Fire Emblem Fortune's Weave](https://velhoblog.online/posts/2026-12-16-wave-2-do-expansion-pass-de-fire-emblem-fortune-s-weave-traz-deuses-limitados)
 
 Dá para entender a lógica da decisão. Deuses não são soldados comuns, e faz certo sentido que eles não fiquem frequentando as instalações de Dagsion ou mudando de classe ao gosto do jogador. Se a ideia é passar a sensação de que estamos lidando com forças muito acima dos mortais, deixar o desenvolvimento deles fora das nossas mãos tem até uma coerência.
 

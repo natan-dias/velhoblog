@@ -6,7 +6,7 @@ cover: "../../assets/posts/2026-12-16-Fire-Emblem-DLC-part-2.jpg"
 coverAlt: "Fire Emblem DLC Parte 2"
 category: noticia
 tags: ["nintendo", "fire emblem", "fire emblem fortune's weave", "dlc"]
-draft: true
+draft: false
 featured: false
 ---
 

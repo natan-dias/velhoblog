@@ -6,12 +6,29 @@ import Pagination from '../components/Pagination.astro';
 import FireEmblemCTA from '../components/FireEmblemCTA.astro';
 import YouTubeCTA from '../components/YouTubeCTA.astro';
 import { getPosts } from '../lib';
-import { POSTS_PER_PAGE } from '../config';
+import { HOME_FIRST_PAGE, POSTS_PER_PAGE } from '../config';
 export const getStaticPaths = (async ({ paginate }) => {
   const posts = await getPosts();
   const hero = posts.find((p) => p.data.featured) ?? posts[0];
-  // O destaque abre a página 1 e conta dentro dos 7 posts.
-  return paginate(hero ? [hero, ...posts.filter((p) => p !== hero)] : [], { pageSize: POSTS_PER_PAGE });
+  // O destaque abre a página 1 e conta dentro dos 7 posts; as demais páginas têm 9.
+  const ordered = hero ? [hero, ...posts.filter((p) => p !== hero)] : [];
+  const chunks = [ordered.slice(0, HOME_FIRST_PAGE)];
+  for (let i = HOME_FIRST_PAGE; i < ordered.length; i += POSTS_PER_PAGE) chunks.push(ordered.slice(i, i + POSTS_PER_PAGE));
+  const url = (n: number) => (n === 1 ? '/' : `/${n}`);
+  return chunks.map((data, i) => {
+    const n = i + 1;
+    return {
+      params: { page: n === 1 ? undefined : String(n) },
+      props: {
+        page: {
+          data,
+          currentPage: n,
+          lastPage: chunks.length,
+          url: { prev: n > 1 ? url(n - 1) : undefined, next: n < chunks.length ? url(n + 1) : undefined },
+        },
+      },
+    };
+  });
 }) satisfies GetStaticPaths;
 const { page } = Astro.props;
 const isFirst = page.currentPage === 1;

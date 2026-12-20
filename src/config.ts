@@ -28,4 +28,6 @@ export type Category = keyof typeof CATEGORIES;
 export const YOUTUBE_CHANNEL_ID = 'UCCT3rfjcmEzx3zmBO1ILRhw';
 export const LATEST_VIDEOS = 6;
 
-export const POSTS_PER_PAGE = 7;
+// Página 1 da home: destaque + 6 cards. Demais páginas e listas: grade 3x3.
+export const HOME_FIRST_PAGE = 7;
+export const POSTS_PER_PAGE = 9;

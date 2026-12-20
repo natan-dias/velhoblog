@@ -1,6 +1,5 @@
 ---
-import type { Page } from 'astro';
-interface Props { page: Page<unknown>; }
+interface Props { page: { currentPage: number; lastPage: number; url: { prev?: string; next?: string } }; }
 const { page } = Astro.props;
 ---
 {page.lastPage > 1 && (

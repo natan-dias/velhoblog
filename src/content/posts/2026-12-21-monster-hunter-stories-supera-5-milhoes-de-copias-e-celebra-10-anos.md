@@ -2,11 +2,11 @@
 title: "Monster Hunter Stories supera 5 milhões de cópias e celebra 10 anos"
 description: "A Capcom anunciou que a série Monster Hunter Stories passou de 5 milhões de cópias vendidas, no ano em que o spin-off completa uma década."
 date: 2026-12-21
-cover: "../../assets/posts/placeholder-noticia.png"
-coverAlt: "Imagem a escolher"
+cover: "../../assets/posts/2026-12-21-MHStories.jpg"
+coverAlt: "Monster Hunter Stories 3 cover"
 category: noticia
 tags: ["monster hunter", "monster hunter stories", "capcom", "vendas"]
-draft: true
+draft: false
 featured: false
 ---
 

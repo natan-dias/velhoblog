@@ -21,7 +21,9 @@ Blog do canal [Velho Jogador](https://www.youtube.com/@VelhoteJogador): notícia
 3. Preencha o texto em Markdown e troque `draft: true` por `draft: false`.
 4. Faça push na `main`: o GitHub Actions publica em ~1 minuto.
 
-Campos do topo do arquivo: `title`, `description` (resumo do card), `date`, `cover`, `coverAlt`, `category` (`noticia | review | video | artigo`), `tags`, `featured` (post em destaque na home), `draft`, `youtube` (ID de vídeo opcional).
+5. (Opcional) `npm run instagram <trecho-do-nome-do-post>` gera em `instagram/<post>/` quatro imagens 1080×1350 (capa, o que aconteceu, minha opinião, chamada para o blog) e `legenda.txt`, prontas para postar manualmente como carrossel. Não precisa de conta Business nem de API. Usa o Chrome já instalado (ou `CHROME=/caminho`). Os textos dos slides saem do próprio post; para controlar, adicione `ig_facts: "..."` e `ig_opinion: "..."` ao topo do arquivo.
+
+Campos do topo do arquivo: `title`, `description` (resumo do card), `date`, `cover`, `coverAlt`, `category` (`noticia | review | video | artigo`), `tags`, `featured` (post em destaque na home), `draft`, `youtube` (ID de vídeo opcional), `ig_facts` e `ig_opinion` (textos dos slides do Instagram, opcionais).
 
 ## Para desenvolvedores
 

@@ -11,6 +11,7 @@ Blog do canal [Velho Jogador](https://www.youtube.com/@VelhoteJogador): notícia
 - **Compartilhar** (X, Threads, Facebook e copiar link)
 - **Comentários** por post via [giscus](https://giscus.app) (GitHub Discussions)
 - **Últimos 6 vídeos do YouTube (sem Shorts)** na página Vídeos, atualizados a cada deploy (*Actions → Deploy to GitHub Pages → Run workflow*)
+- **Estatísticas de visitas** via Cloudflare Web Analytics (sem cookies, só em produção)
 - Tema escuro/claro, RSS (`/rss.xml`), sitemap, Open Graph
 
 ## Como criar um post
@@ -39,6 +40,7 @@ Requer Node 22.23.4+ (veja `.nvmrc`). Detalhes em [TECH_STACK.md](TECH_STACK.md)
 2. DNS do domínio: registros `A` do apex para `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; opcional `CNAME www` → `natan-dias.github.io`.
 3. Comentários: ative *Discussions* no repositório, instale o [app giscus](https://github.com/apps/giscus), gere os valores em https://giscus.app e preencha `repoId` e `categoryId` em `src/config.ts`.
 4. Google: no [Search Console](https://search.google.com/search-console), adicione a propriedade *Domínio* `velhoblog.online` (verificação por registro TXT no DNS), envie o sitemap `sitemap-index.xml` e use *Inspeção de URL → Solicitar indexação* nas páginas principais. O `robots.txt` já aponta para o sitemap.
+5. Estatísticas: crie uma conta gratuita na Cloudflare, abra *Analytics & Logs → Web Analytics → Add a site* com `velhoblog.online` (snippet JS manual, sem mover o DNS) e copie o `token` para `CF_ANALYTICS_TOKEN` em `src/config.ts` (vazio = desativado).
 
 ## Licença
 

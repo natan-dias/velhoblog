@@ -9,7 +9,8 @@
     "check": "astro check",
     "preview": "astro preview",
     "new-post": "node scripts/new-post.mjs",
-    "instagram": "node scripts/instagram-carousel.mjs"
+    "instagram": "node scripts/instagram-carousel.mjs",
+    "instagram:video": "node scripts/video-carousel.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",

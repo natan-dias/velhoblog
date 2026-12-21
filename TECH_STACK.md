@@ -5,6 +5,7 @@
 - Plain CSS (`src/styles/global.css`), self-hosted fonts via `@fontsource-variable` (Inter, Space Grotesk)
 - `@astrojs/rss`, `@astrojs/sitemap`
 - giscus for comments (GitHub Discussions)
+- Cloudflare Web Analytics (cookieless beacon in `Base.astro`, prod only; token in `src/config.ts`)
 - GitHub Pages deploy via `.github/workflows/deploy.yml`; custom domain in `public/CNAME`
 
 ## Structure

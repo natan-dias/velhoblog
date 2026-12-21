@@ -16,6 +16,9 @@ export const GISCUS = {
   categoryId: 'DIC_kwDOV1pI684DNAC5',
 };
 
+// Token do Cloudflare Web Analytics (veja README.md). Vazio = desativado.
+export const CF_ANALYTICS_TOKEN = '70fb9feffbc34208ae3c83d122fb77bb';
+
 export const CATEGORIES = {
   noticia: 'Notícias',
   review: 'Reviews',

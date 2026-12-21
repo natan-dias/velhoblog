@@ -1,4 +1,4 @@
-// Gera as imagens (1080x1350) e a legenda de um carrossel do Instagram a partir de um post.
+// Gera as imagens (1080x1350) e as legendas (Instagram, Threads e X) de um post.
 // Sem dependências npm: usa o Chrome/Chromium já instalado (headless) para renderizar.
 // Uso: npm run instagram <trecho-do-nome-do-post>   (ou CHROME=/caminho/do/chrome para outro navegador)
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, rmSync } from 'node:fs';
@@ -200,4 +200,22 @@ writeFileSync(
   `${fm.title}\n\n${fm.description}\n\n👉 Post completo no link da bio (${URL_SITE})\n\n${hashtags}\n`,
 );
 
-console.log(`Gerado em instagram/${slug}/ (${slides.length} imagens + legenda.txt)`);
+// Threads (500 caracteres) e X (280; links contam 23): aceitam link clicável, então usam a URL do post.
+const postUrl = `https://${URL_SITE}/posts/${slug.toLowerCase()}/`;
+const tags = hashtags.split(' ');
+const URL_X = 23;
+
+let threads = `${fm.title}\n\n${fm.description}\n\n${postUrl}\n\n${tags[0]}`;
+if (threads.length > 500) threads = `${fm.title}\n\n${postUrl}\n\n${tags[0]}`;
+writeFileSync(resolve(out, 'legenda-threads.txt'), threads + '\n');
+
+let x = `${fm.title}\n\n${postUrl}`;
+if (x.length - postUrl.length + URL_X > 280) {
+  x = `${fm.title.slice(0, 280 - URL_X - 4).trimEnd()}…\n\n${postUrl}`;
+}
+for (const t of tags.slice(0, 2)) {
+  if (x.length - postUrl.length + URL_X + 1 + t.length <= 280) x += ` ${t}`;
+}
+writeFileSync(resolve(out, 'legenda-x.txt'), x + '\n');
+
+console.log(`Gerado em instagram/${slug}/ (${slides.length} imagens + legenda.txt, legenda-threads.txt, legenda-x.txt)`);

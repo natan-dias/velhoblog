@@ -81,6 +81,11 @@ const opinion = opinionPart ? paragraphs(opinionPart.replace(/^[^\n]*\n/, '')).j
 const facts = fm.ig_facts || limit(intro);
 const opinionText = fm.ig_opinion || (opinion ? limit(opinion) : '');
 
+// Review não tem seção de fatos: o resumo precisa vir de ig_facts/ig_opinion (skill velhoblog-instagram).
+const isReview = fm.category === 'review';
+if (isReview && !(fm.ig_facts && fm.ig_opinion))
+  console.warn('Aviso: review sem ig_facts/ig_opinion; o texto dos slides sai do começo do post. Use a skill velhoblog-instagram.');
+
 // Capa: caminho relativo ao .md.
 const coverPath = resolve(dirname(file), fm.cover);
 if (!existsSync(coverPath)) throw new Error(`Capa não encontrada: ${coverPath}`);
@@ -93,7 +98,7 @@ slides.push((n, t) => `
   <div class="cover-title display" style="font-size:${fm.title.length > 70 ? 70 : 84}px">${esc(fm.title)}</div>
   <div class="bar"><span>Deslize para ler →</span><span>${n}/${t}</span></div>`);
 if (facts)
-  slides.push((n, t) => `${brand('')}<div class="card"><div class="label">O que aconteceu</div>
+  slides.push((n, t) => `${brand('')}<div class="card"><div class="label">${isReview ? 'Sobre o jogo' : 'O que aconteceu'}</div>
     <div class="text" style="font-size:${size(facts)}px">${esc(facts)}</div></div>${bar(n, t)}`);
 if (opinionText)
   slides.push((n, t) => `${brand('')}<div class="card"><div class="label">Minha opinião</div>

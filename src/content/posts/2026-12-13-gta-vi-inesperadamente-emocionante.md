@@ -8,6 +8,8 @@ category: review # noticia | review | video | artigo
 tags: ["review", "GTA VI", "artigo", "opinião"]
 featured: false
 draft: false # troque para false para publicar
+ig_facts: "GTA VI, da Rockstar, acompanha Jason e Lucia em Leonida, um gigantesco mundo aberto. Não sou um grande fã da franquia e não pretendia comprar no lançamento, mas o FOMO e as primeiras críticas me convenceram na véspera. Foram 90 horas de gameplay."
+ig_opinion: "Jason e Lucia são, para mim, os melhores protagonistas da franquia, e a campanha e as quests secundárias são ótimas. Parte da história só aparece para quem passa tempo com o casal. Ainda prefiro a história de Red Dead Redemption 2, mas o final me emocionou de verdade. Eu recomendo, mesmo para quem não é fã."
 # youtube: "ID_DO_VIDEO" # opcional: incorpora um vídeo do YouTube
 ---
 

@@ -7,6 +7,8 @@ coverAlt: "Platinum Games"
 category: noticia
 tags: ["platinumgames","project g.g.","notícia","opinião"]
 draft: false
+ig_facts: "A PlatinumGames suspendeu o desenvolvimento de Project G.G., jogo de heróis anunciado em fevereiro de 2020. O projeto tinha originalmente outro diretor. Segundo a VGC, o CEO confirmou que o jogo está em espera e disse não ter arrependimentos quanto às grandes saídas de profissionais da empresa."
+ig_opinion: "Não é uma notícia fácil. Um jogo anunciado em 2020 e agora em espera deixa um gosto amargo. Espero que \"em espera\" signifique mesmo uma pausa, e não um adeus disfarçado. Também espero que a Platinum explique melhor o que muda daqui para frente. Por enquanto, acho prudente não alimentar muita esperança."
 featured: false
 agent: true
 agentStory: "platinumgames-project-gg-suspended"
@@ -15,9 +17,9 @@ agentSources: ["https://www.gematsu.com/2026/12/platinumgames-pauses-development
 
 A PlatinumGames suspendeu o desenvolvimento de Project G.G.
 
-Segundo o Gematsu, o jogo de heróis foi anunciado em fevereiro de 2020. O site também informa que o projeto tinha originalmente outro diretor, que já não está à frente dele. O nome não consta no trecho disponível.
+Segundo o Gematsu, o jogo de heróis foi anunciado em fevereiro de 2020. O site também informa que o projeto tinha originalmente outro diretor, que já não está à frente dele.
 
-Já a VGC diz que o CEO da Platinum confirmou que Project G.G. está em espera (on hold). De acordo com o veículo, o CEO afirmou não ter arrependimentos quanto às grandes saídas de profissionais da empresa. A VGC também relata que a empresa mudou de foco e deixou de fazer os jogos que queria fazer. O trecho disponível termina aí.
+Já a VGC diz que o CEO da Platinum confirmou que Project G.G. está em espera (on hold). De acordo com o veículo, o CEO afirmou não ter arrependimentos quanto às grandes saídas de profissionais da empresa. A VGC também relata que a empresa mudou de foco e deixou de fazer os jogos que queria fazer.
 
 ## Minha opinião
 

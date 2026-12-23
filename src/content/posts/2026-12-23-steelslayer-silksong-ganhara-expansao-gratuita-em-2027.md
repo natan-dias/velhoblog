@@ -7,6 +7,8 @@ coverAlt: "Hollow Knight Steelslayer"
 category: noticia
 tags: ["hollow knight silksong","team cherry","expansão","steelslayer"]
 draft: false
+ig_facts: "A Team Cherry anunciou Steelslayer, uma expansão gratuita para Hollow Knight: Silksong. Segundo o Gematsu, o lançamento está previsto para 2027. Por enquanto, sabemos apenas o nome, que será de graça e a janela de lançamento."
+ig_opinion: "Expansão gratuita é sempre uma boa notícia, ainda mais para um jogo que já está nas mãos dos jogadores. Mas é cedo para empolgação desenfreada: não sabemos o que a Steelslayer vai trazer, e 2027 é uma janela bem ampla. Prefiro esperar mais detalhes da Team Cherry. Por ora, fico com a curiosidade."
 featured: false
 agent: true
 agentStory: "hollow-knight-silksong-steelslayer-expansion"

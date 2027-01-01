@@ -93,12 +93,12 @@ const cover = dataUri(coverPath);
 
 const slides = [];
 slides.push((n, t) => `
-  <div class="cover-bg" style="background-image:url('${cover}')"></div><div class="cover-shade"></div>
+  <div class="cover-bg" style="background-image:url('${cover}');${fm.ig_cover_style ?? ''}"></div><div class="cover-shade"></div>
   ${brand(CATEGORIES[fm.category] ?? '')}
   <div class="cover-title display" style="font-size:${fm.title.length > 70 ? 70 : 84}px">${esc(fm.title)}</div>
   <div class="bar"><span>Deslize para ler →</span><span>${n}/${t}</span></div>`);
 if (facts)
-  slides.push((n, t) => `${brand('')}<div class="card"><div class="label">${isReview ? 'Sobre o jogo' : 'O que aconteceu'}</div>
+  slides.push((n, t) => `${brand('')}<div class="card"><div class="label">${isReview || fm.category === 'artigo' ? 'Sobre o jogo' : 'O que aconteceu'}</div>
     <div class="text" style="font-size:${size(facts)}px">${esc(facts)}</div></div>${bar(n, t)}`);
 if (opinionText)
   slides.push((n, t) => `${brand('')}<div class="card"><div class="label">Minha opinião</div>
